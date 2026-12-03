@@ -9,7 +9,7 @@ Predicts each team's chance of winning the Premier League.
 
 The model is tested on past seasons and compared with bookmaker odds.
 
-**Tools:** Python, pandas, scikit-learn, Google Colab
-**Data:** football-data.co.uk
+**Tools:** Python, pandas, scikit-learn, Jupyter (VS Code)
+**Data:** football-data.co.uk, included in /data for reproducibility
 
 *Work in progress.*
